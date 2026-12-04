@@ -1,0 +1,5 @@
+site/
+*.zip
+*.csv
+__pycache__/
+*.pyc
